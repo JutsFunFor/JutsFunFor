@@ -1,8 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="226" viewBox="0 0 480 226" role="img"><title>JustForFun</title><desc>The name in hexadecimal and pixel lettering. Bringing FPGA boards back to life.</desc>
-<rect x="0" y="0" width="480" height="226" fill="#171519"/>
-<text x="22" y="39" fill="#d2a77c" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" letter-spacing="1">4A 75 73 74 46 6F 72 46 75 6E</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="226" viewBox="0 0 480 226" role="img"><title>JustForFun</title><desc>The name in pixels, loaded byte by byte like a bitstream. Bringing fpga boards back to life.</desc>
+<style>.p{animation:load .4s both,shine 9s infinite}@keyframes load{0%{fill:#3a302a}55%{fill:#fff6df}100%{fill:#ffc365}}@keyframes shine{0%,5%,100%{fill:#ffc365}2.5%{fill:#fff6df}}.b{animation:byte .3s both}@keyframes byte{0%{opacity:.22}100%{opacity:1}}.d{animation:done .25s 2.75s both}@keyframes done{0%{fill:#3a302a}100%{fill:#9ad27b}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect width="480" height="226" rx="10" fill="#171519"/>
+<text x="22.0" y="39" fill="#d2a77c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" class="b" style="animation-delay:0.00s">4A</text>
+<text x="53.8" y="39" fill="#d2a77c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" class="b" style="animation-delay:0.24s">75</text>
+<text x="85.6" y="39" fill="#d2a77c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" class="b" style="animation-delay:0.48s">73</text>
+<text x="117.4" y="39" fill="#d2a77c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" class="b" style="animation-delay:0.72s">74</text>
+<text x="149.2" y="39" fill="#d2a77c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" class="b" style="animation-delay:0.96s">46</text>
+<text x="181.0" y="39" fill="#d2a77c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" class="b" style="animation-delay:1.20s">6F</text>
+<text x="212.8" y="39" fill="#d2a77c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" class="b" style="animation-delay:1.44s">72</text>
+<text x="244.6" y="39" fill="#d2a77c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" class="b" style="animation-delay:1.68s">46</text>
+<text x="276.4" y="39" fill="#d2a77c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" class="b" style="animation-delay:1.92s">75</text>
+<text x="308.2" y="39" fill="#d2a77c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" class="b" style="animation-delay:2.16s">6E</text>
 <rect x="22" y="54" width="436" height="1" fill="#665140"/>
-<path transform="translate(22 83) scale(7.4)" fill="#ffc365" d="M2 0h.94v.94h-.94z M3 0h.94v.94h-.94z M4 0h.94v.94h-.94z M3 1h.94v.94h-.94z M3 2h.94v.94h-.94z M3 3h.94v.94h-.94z M3 4h.94v.94h-.94z M0 5h.94v.94h-.94z M3 5h.94v.94h-.94z M1 6h.94v.94h-.94z M2 6h.94v.94h-.94z M6 2h.94v.94h-.94z M10 2h.94v.94h-.94z M6 3h.94v.94h-.94z M10 3h.94v.94h-.94z M6 4h.94v.94h-.94z M10 4h.94v.94h-.94z M6 5h.94v.94h-.94z M9 5h.94v.94h-.94z M10 5h.94v.94h-.94z M7 6h.94v.94h-.94z M8 6h.94v.94h-.94z M10 6h.94v.94h-.94z M13 2h.94v.94h-.94z M14 2h.94v.94h-.94z M15 2h.94v.94h-.94z M16 2h.94v.94h-.94z M12 3h.94v.94h-.94z M13 4h.94v.94h-.94z M14 4h.94v.94h-.94z M15 4h.94v.94h-.94z M16 5h.94v.94h-.94z M12 6h.94v.94h-.94z M13 6h.94v.94h-.94z M14 6h.94v.94h-.94z M15 6h.94v.94h-.94z M20 0h.94v.94h-.94z M20 1h.94v.94h-.94z M18 2h.94v.94h-.94z M19 2h.94v.94h-.94z M20 2h.94v.94h-.94z M21 2h.94v.94h-.94z M22 2h.94v.94h-.94z M20 3h.94v.94h-.94z M20 4h.94v.94h-.94z M20 5h.94v.94h-.94z M22 5h.94v.94h-.94z M21 6h.94v.94h-.94z M24 0h.94v.94h-.94z M25 0h.94v.94h-.94z M26 0h.94v.94h-.94z M27 0h.94v.94h-.94z M28 0h.94v.94h-.94z M24 1h.94v.94h-.94z M24 2h.94v.94h-.94z M24 3h.94v.94h-.94z M25 3h.94v.94h-.94z M26 3h.94v.94h-.94z M27 3h.94v.94h-.94z M24 4h.94v.94h-.94z M24 5h.94v.94h-.94z M24 6h.94v.94h-.94z M31 2h.94v.94h-.94z M32 2h.94v.94h-.94z M33 2h.94v.94h-.94z M30 3h.94v.94h-.94z M34 3h.94v.94h-.94z M30 4h.94v.94h-.94z M34 4h.94v.94h-.94z M30 5h.94v.94h-.94z M34 5h.94v.94h-.94z M31 6h.94v.94h-.94z M32 6h.94v.94h-.94z M33 6h.94v.94h-.94z M36 2h.94v.94h-.94z M38 2h.94v.94h-.94z M39 2h.94v.94h-.94z M40 2h.94v.94h-.94z M36 3h.94v.94h-.94z M37 3h.94v.94h-.94z M36 4h.94v.94h-.94z M36 5h.94v.94h-.94z M36 6h.94v.94h-.94z M42 0h.94v.94h-.94z M43 0h.94v.94h-.94z M44 0h.94v.94h-.94z M45 0h.94v.94h-.94z M46 0h.94v.94h-.94z M42 1h.94v.94h-.94z M42 2h.94v.94h-.94z M42 3h.94v.94h-.94z M43 3h.94v.94h-.94z M44 3h.94v.94h-.94z M45 3h.94v.94h-.94z M42 4h.94v.94h-.94z M42 5h.94v.94h-.94z M42 6h.94v.94h-.94z M48 2h.94v.94h-.94z M52 2h.94v.94h-.94z M48 3h.94v.94h-.94z M52 3h.94v.94h-.94z M48 4h.94v.94h-.94z M52 4h.94v.94h-.94z M48 5h.94v.94h-.94z M51 5h.94v.94h-.94z M52 5h.94v.94h-.94z M49 6h.94v.94h-.94z M50 6h.94v.94h-.94z M52 6h.94v.94h-.94z M54 2h.94v.94h-.94z M56 2h.94v.94h-.94z M57 2h.94v.94h-.94z M54 3h.94v.94h-.94z M55 3h.94v.94h-.94z M58 3h.94v.94h-.94z M54 4h.94v.94h-.94z M58 4h.94v.94h-.94z M54 5h.94v.94h-.94z M58 5h.94v.94h-.94z M54 6h.94v.94h-.94z M58 6h.94v.94h-.94z"/>
-<text x="22" y="187" fill="#ff784d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="19" >//</text>
-<text x="55" y="187" fill="#f5ead8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="19" >bringing FPGA boards back to life</text>
+<g transform="translate(22 83) scale(7.4)">
+<path class="p" fill="#ffc365" style="animation-delay:0.00s,5.00s" d="M0 5h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.04s,5.02s" d="M1 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.08s,5.04s" d="M2 0h0.94v0.94h-0.94z M2 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.12s,5.05s" d="M3 0h0.94v0.94h-0.94z M3 1h0.94v0.94h-0.94z M3 2h0.94v0.94h-0.94z M3 3h0.94v0.94h-0.94z M3 4h0.94v0.94h-0.94z M3 5h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.16s,5.07s" d="M4 0h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.24s,5.11s" d="M6 2h0.94v0.94h-0.94z M6 3h0.94v0.94h-0.94z M6 4h0.94v0.94h-0.94z M6 5h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.28s,5.13s" d="M7 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.32s,5.14s" d="M8 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.36s,5.16s" d="M9 5h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.40s,5.18s" d="M10 2h0.94v0.94h-0.94z M10 3h0.94v0.94h-0.94z M10 4h0.94v0.94h-0.94z M10 5h0.94v0.94h-0.94z M10 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.48s,5.22s" d="M12 3h0.94v0.94h-0.94z M12 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.52s,5.23s" d="M13 2h0.94v0.94h-0.94z M13 4h0.94v0.94h-0.94z M13 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.56s,5.25s" d="M14 2h0.94v0.94h-0.94z M14 4h0.94v0.94h-0.94z M14 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.60s,5.27s" d="M15 2h0.94v0.94h-0.94z M15 4h0.94v0.94h-0.94z M15 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.64s,5.29s" d="M16 2h0.94v0.94h-0.94z M16 5h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.72s,5.32s" d="M18 2h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.76s,5.34s" d="M19 2h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.80s,5.36s" d="M20 0h0.94v0.94h-0.94z M20 1h0.94v0.94h-0.94z M20 2h0.94v0.94h-0.94z M20 3h0.94v0.94h-0.94z M20 4h0.94v0.94h-0.94z M20 5h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.84s,5.38s" d="M21 2h0.94v0.94h-0.94z M21 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.88s,5.40s" d="M22 2h0.94v0.94h-0.94z M22 5h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.96s,5.43s" d="M24 0h0.94v0.94h-0.94z M24 1h0.94v0.94h-0.94z M24 2h0.94v0.94h-0.94z M24 3h0.94v0.94h-0.94z M24 4h0.94v0.94h-0.94z M24 5h0.94v0.94h-0.94z M24 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.00s,5.45s" d="M25 0h0.94v0.94h-0.94z M25 3h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.04s,5.47s" d="M26 0h0.94v0.94h-0.94z M26 3h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.08s,5.49s" d="M27 0h0.94v0.94h-0.94z M27 3h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.12s,5.50s" d="M28 0h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.20s,5.54s" d="M30 3h0.94v0.94h-0.94z M30 4h0.94v0.94h-0.94z M30 5h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.24s,5.56s" d="M31 2h0.94v0.94h-0.94z M31 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.28s,5.58s" d="M32 2h0.94v0.94h-0.94z M32 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.32s,5.59s" d="M33 2h0.94v0.94h-0.94z M33 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.36s,5.61s" d="M34 3h0.94v0.94h-0.94z M34 4h0.94v0.94h-0.94z M34 5h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.44s,5.65s" d="M36 2h0.94v0.94h-0.94z M36 3h0.94v0.94h-0.94z M36 4h0.94v0.94h-0.94z M36 5h0.94v0.94h-0.94z M36 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.48s,5.67s" d="M37 3h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.52s,5.68s" d="M38 2h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.56s,5.70s" d="M39 2h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.60s,5.72s" d="M40 2h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.68s,5.76s" d="M42 0h0.94v0.94h-0.94z M42 1h0.94v0.94h-0.94z M42 2h0.94v0.94h-0.94z M42 3h0.94v0.94h-0.94z M42 4h0.94v0.94h-0.94z M42 5h0.94v0.94h-0.94z M42 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.72s,5.77s" d="M43 0h0.94v0.94h-0.94z M43 3h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.76s,5.79s" d="M44 0h0.94v0.94h-0.94z M44 3h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.80s,5.81s" d="M45 0h0.94v0.94h-0.94z M45 3h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.84s,5.83s" d="M46 0h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.92s,5.86s" d="M48 2h0.94v0.94h-0.94z M48 3h0.94v0.94h-0.94z M48 4h0.94v0.94h-0.94z M48 5h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.96s,5.88s" d="M49 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:2.00s,5.90s" d="M50 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:2.04s,5.92s" d="M51 5h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:2.08s,5.94s" d="M52 2h0.94v0.94h-0.94z M52 3h0.94v0.94h-0.94z M52 4h0.94v0.94h-0.94z M52 5h0.94v0.94h-0.94z M52 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:2.16s,5.97s" d="M54 2h0.94v0.94h-0.94z M54 3h0.94v0.94h-0.94z M54 4h0.94v0.94h-0.94z M54 5h0.94v0.94h-0.94z M54 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:2.20s,5.99s" d="M55 3h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:2.24s,6.01s" d="M56 2h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:2.28s,6.03s" d="M57 2h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:2.32s,6.04s" d="M58 3h0.94v0.94h-0.94z M58 4h0.94v0.94h-0.94z M58 5h0.94v0.94h-0.94z M58 6h0.94v0.94h-0.94z"/>
+</g>
+<text x="22" y="187" fill="#ff784d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="19">//</text><text x="55.25" y="187" fill="#f5ead8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="19">bringing FPGA boards back to life</text>
 </svg>

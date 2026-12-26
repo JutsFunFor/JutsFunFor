@@ -1,88 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="304" viewBox="0 0 960 304" role="img"><title>JustForFun</title><desc>The name in hexadecimal and pixel lettering. Bringing FPGA boards back to life.</desc>
-<rect x="0" y="0" width="960" height="304" fill="#171519"/>
-<text x="38" y="47" fill="#d2a77c" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18" letter-spacing="1">4A 75 73 74 46 6F 72 46 75 6E</text>
-<rect x="732" y="35" width="2" height="4" fill="#55453b"/>
-<rect x="735" y="35" width="2" height="4" fill="#ffc365"/>
-<rect x="738" y="35" width="2" height="4" fill="#55453b"/>
-<rect x="741" y="35" width="2" height="4" fill="#55453b"/>
-<rect x="732" y="40" width="2" height="4" fill="#ffc365"/>
-<rect x="735" y="40" width="2" height="4" fill="#55453b"/>
-<rect x="738" y="40" width="2" height="4" fill="#ffc365"/>
-<rect x="741" y="40" width="2" height="4" fill="#55453b"/>
-<rect x="750" y="35" width="2" height="4" fill="#55453b"/>
-<rect x="753" y="35" width="2" height="4" fill="#ffc365"/>
-<rect x="756" y="35" width="2" height="4" fill="#ffc365"/>
-<rect x="759" y="35" width="2" height="4" fill="#ffc365"/>
-<rect x="750" y="40" width="2" height="4" fill="#55453b"/>
-<rect x="753" y="40" width="2" height="4" fill="#ffc365"/>
-<rect x="756" y="40" width="2" height="4" fill="#55453b"/>
-<rect x="759" y="40" width="2" height="4" fill="#ffc365"/>
-<rect x="768" y="35" width="2" height="4" fill="#55453b"/>
-<rect x="771" y="35" width="2" height="4" fill="#ffc365"/>
-<rect x="774" y="35" width="2" height="4" fill="#ffc365"/>
-<rect x="777" y="35" width="2" height="4" fill="#ffc365"/>
-<rect x="768" y="40" width="2" height="4" fill="#55453b"/>
-<rect x="771" y="40" width="2" height="4" fill="#55453b"/>
-<rect x="774" y="40" width="2" height="4" fill="#ffc365"/>
-<rect x="777" y="40" width="2" height="4" fill="#ffc365"/>
-<rect x="786" y="35" width="2" height="4" fill="#55453b"/>
-<rect x="789" y="35" width="2" height="4" fill="#ffc365"/>
-<rect x="792" y="35" width="2" height="4" fill="#ffc365"/>
-<rect x="795" y="35" width="2" height="4" fill="#ffc365"/>
-<rect x="786" y="40" width="2" height="4" fill="#55453b"/>
-<rect x="789" y="40" width="2" height="4" fill="#ffc365"/>
-<rect x="792" y="40" width="2" height="4" fill="#55453b"/>
-<rect x="795" y="40" width="2" height="4" fill="#55453b"/>
-<rect x="804" y="35" width="2" height="4" fill="#55453b"/>
-<rect x="807" y="35" width="2" height="4" fill="#ffc365"/>
-<rect x="810" y="35" width="2" height="4" fill="#55453b"/>
-<rect x="813" y="35" width="2" height="4" fill="#55453b"/>
-<rect x="804" y="40" width="2" height="4" fill="#55453b"/>
-<rect x="807" y="40" width="2" height="4" fill="#ffc365"/>
-<rect x="810" y="40" width="2" height="4" fill="#ffc365"/>
-<rect x="813" y="40" width="2" height="4" fill="#55453b"/>
-<rect x="822" y="35" width="2" height="4" fill="#55453b"/>
-<rect x="825" y="35" width="2" height="4" fill="#ffc365"/>
-<rect x="828" y="35" width="2" height="4" fill="#ffc365"/>
-<rect x="831" y="35" width="2" height="4" fill="#55453b"/>
-<rect x="822" y="40" width="2" height="4" fill="#ffc365"/>
-<rect x="825" y="40" width="2" height="4" fill="#ffc365"/>
-<rect x="828" y="40" width="2" height="4" fill="#ffc365"/>
-<rect x="831" y="40" width="2" height="4" fill="#ffc365"/>
-<rect x="840" y="35" width="2" height="4" fill="#55453b"/>
-<rect x="843" y="35" width="2" height="4" fill="#ffc365"/>
-<rect x="846" y="35" width="2" height="4" fill="#ffc365"/>
-<rect x="849" y="35" width="2" height="4" fill="#ffc365"/>
-<rect x="840" y="40" width="2" height="4" fill="#55453b"/>
-<rect x="843" y="40" width="2" height="4" fill="#55453b"/>
-<rect x="846" y="40" width="2" height="4" fill="#ffc365"/>
-<rect x="849" y="40" width="2" height="4" fill="#55453b"/>
-<rect x="858" y="35" width="2" height="4" fill="#55453b"/>
-<rect x="861" y="35" width="2" height="4" fill="#ffc365"/>
-<rect x="864" y="35" width="2" height="4" fill="#55453b"/>
-<rect x="867" y="35" width="2" height="4" fill="#55453b"/>
-<rect x="858" y="40" width="2" height="4" fill="#55453b"/>
-<rect x="861" y="40" width="2" height="4" fill="#ffc365"/>
-<rect x="864" y="40" width="2" height="4" fill="#ffc365"/>
-<rect x="867" y="40" width="2" height="4" fill="#55453b"/>
-<rect x="876" y="35" width="2" height="4" fill="#55453b"/>
-<rect x="879" y="35" width="2" height="4" fill="#ffc365"/>
-<rect x="882" y="35" width="2" height="4" fill="#ffc365"/>
-<rect x="885" y="35" width="2" height="4" fill="#ffc365"/>
-<rect x="876" y="40" width="2" height="4" fill="#55453b"/>
-<rect x="879" y="40" width="2" height="4" fill="#ffc365"/>
-<rect x="882" y="40" width="2" height="4" fill="#55453b"/>
-<rect x="885" y="40" width="2" height="4" fill="#ffc365"/>
-<rect x="894" y="35" width="2" height="4" fill="#55453b"/>
-<rect x="897" y="35" width="2" height="4" fill="#ffc365"/>
-<rect x="900" y="35" width="2" height="4" fill="#ffc365"/>
-<rect x="903" y="35" width="2" height="4" fill="#55453b"/>
-<rect x="894" y="40" width="2" height="4" fill="#ffc365"/>
-<rect x="897" y="40" width="2" height="4" fill="#ffc365"/>
-<rect x="900" y="40" width="2" height="4" fill="#ffc365"/>
-<rect x="903" y="40" width="2" height="4" fill="#55453b"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="304" viewBox="0 0 960 304" role="img"><title>JustForFun</title><desc>The name in pixels, loaded byte by byte like a bitstream. Bringing fpga boards back to life.</desc>
+<style>.p{animation:load .4s both,shine 9s infinite}@keyframes load{0%{fill:#3a302a}55%{fill:#fff6df}100%{fill:#ffc365}}@keyframes shine{0%,5%,100%{fill:#ffc365}2.5%{fill:#fff6df}}.b{animation:byte .3s both}@keyframes byte{0%{opacity:.22}100%{opacity:1}}.d{animation:done .25s 2.75s both}@keyframes done{0%{fill:#3a302a}100%{fill:#9ad27b}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect width="960" height="304" rx="10" fill="#171519"/>
+<text x="38.0" y="47" fill="#d2a77c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="18" class="b" style="animation-delay:0.00s">4A</text>
+<path class="b" style="animation-delay:0.00s" fill="#ffc365" d="M735 35h2v4h-2z M732 40h2v4h-2z M738 40h2v4h-2z"/>
+<path class="b" style="animation-delay:0.00s" fill="#55453b" d="M732 35h2v4h-2z M738 35h2v4h-2z M741 35h2v4h-2z M735 40h2v4h-2z M741 40h2v4h-2z"/>
+<text x="73.4" y="47" fill="#d2a77c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="18" class="b" style="animation-delay:0.24s">75</text>
+<path class="b" style="animation-delay:0.24s" fill="#ffc365" d="M753 35h2v4h-2z M756 35h2v4h-2z M759 35h2v4h-2z M753 40h2v4h-2z M759 40h2v4h-2z"/>
+<path class="b" style="animation-delay:0.24s" fill="#55453b" d="M750 35h2v4h-2z M750 40h2v4h-2z M756 40h2v4h-2z"/>
+<text x="108.8" y="47" fill="#d2a77c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="18" class="b" style="animation-delay:0.48s">73</text>
+<path class="b" style="animation-delay:0.48s" fill="#ffc365" d="M771 35h2v4h-2z M774 35h2v4h-2z M777 35h2v4h-2z M774 40h2v4h-2z M777 40h2v4h-2z"/>
+<path class="b" style="animation-delay:0.48s" fill="#55453b" d="M768 35h2v4h-2z M768 40h2v4h-2z M771 40h2v4h-2z"/>
+<text x="144.2" y="47" fill="#d2a77c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="18" class="b" style="animation-delay:0.72s">74</text>
+<path class="b" style="animation-delay:0.72s" fill="#ffc365" d="M789 35h2v4h-2z M792 35h2v4h-2z M795 35h2v4h-2z M789 40h2v4h-2z"/>
+<path class="b" style="animation-delay:0.72s" fill="#55453b" d="M786 35h2v4h-2z M786 40h2v4h-2z M792 40h2v4h-2z M795 40h2v4h-2z"/>
+<text x="179.6" y="47" fill="#d2a77c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="18" class="b" style="animation-delay:0.96s">46</text>
+<path class="b" style="animation-delay:0.96s" fill="#ffc365" d="M807 35h2v4h-2z M807 40h2v4h-2z M810 40h2v4h-2z"/>
+<path class="b" style="animation-delay:0.96s" fill="#55453b" d="M804 35h2v4h-2z M810 35h2v4h-2z M813 35h2v4h-2z M804 40h2v4h-2z M813 40h2v4h-2z"/>
+<text x="215.0" y="47" fill="#d2a77c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="18" class="b" style="animation-delay:1.20s">6F</text>
+<path class="b" style="animation-delay:1.20s" fill="#ffc365" d="M825 35h2v4h-2z M828 35h2v4h-2z M822 40h2v4h-2z M825 40h2v4h-2z M828 40h2v4h-2z M831 40h2v4h-2z"/>
+<path class="b" style="animation-delay:1.20s" fill="#55453b" d="M822 35h2v4h-2z M831 35h2v4h-2z"/>
+<text x="250.4" y="47" fill="#d2a77c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="18" class="b" style="animation-delay:1.44s">72</text>
+<path class="b" style="animation-delay:1.44s" fill="#ffc365" d="M843 35h2v4h-2z M846 35h2v4h-2z M849 35h2v4h-2z M846 40h2v4h-2z"/>
+<path class="b" style="animation-delay:1.44s" fill="#55453b" d="M840 35h2v4h-2z M840 40h2v4h-2z M843 40h2v4h-2z M849 40h2v4h-2z"/>
+<text x="285.8" y="47" fill="#d2a77c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="18" class="b" style="animation-delay:1.68s">46</text>
+<path class="b" style="animation-delay:1.68s" fill="#ffc365" d="M861 35h2v4h-2z M861 40h2v4h-2z M864 40h2v4h-2z"/>
+<path class="b" style="animation-delay:1.68s" fill="#55453b" d="M858 35h2v4h-2z M864 35h2v4h-2z M867 35h2v4h-2z M858 40h2v4h-2z M867 40h2v4h-2z"/>
+<text x="321.2" y="47" fill="#d2a77c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="18" class="b" style="animation-delay:1.92s">75</text>
+<path class="b" style="animation-delay:1.92s" fill="#ffc365" d="M879 35h2v4h-2z M882 35h2v4h-2z M885 35h2v4h-2z M879 40h2v4h-2z M885 40h2v4h-2z"/>
+<path class="b" style="animation-delay:1.92s" fill="#55453b" d="M876 35h2v4h-2z M876 40h2v4h-2z M882 40h2v4h-2z"/>
+<text x="356.6" y="47" fill="#d2a77c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="18" class="b" style="animation-delay:2.16s">6E</text>
+<path class="b" style="animation-delay:2.16s" fill="#ffc365" d="M897 35h2v4h-2z M900 35h2v4h-2z M894 40h2v4h-2z M897 40h2v4h-2z M900 40h2v4h-2z"/>
+<path class="b" style="animation-delay:2.16s" fill="#55453b" d="M894 35h2v4h-2z M903 35h2v4h-2z M903 40h2v4h-2z"/>
 <rect x="38" y="63" width="884" height="1" fill="#665140"/>
-<path transform="translate(38 93) scale(15)" fill="#ffc365" d="M2 0h.94v.94h-.94z M3 0h.94v.94h-.94z M4 0h.94v.94h-.94z M3 1h.94v.94h-.94z M3 2h.94v.94h-.94z M3 3h.94v.94h-.94z M3 4h.94v.94h-.94z M0 5h.94v.94h-.94z M3 5h.94v.94h-.94z M1 6h.94v.94h-.94z M2 6h.94v.94h-.94z M6 2h.94v.94h-.94z M10 2h.94v.94h-.94z M6 3h.94v.94h-.94z M10 3h.94v.94h-.94z M6 4h.94v.94h-.94z M10 4h.94v.94h-.94z M6 5h.94v.94h-.94z M9 5h.94v.94h-.94z M10 5h.94v.94h-.94z M7 6h.94v.94h-.94z M8 6h.94v.94h-.94z M10 6h.94v.94h-.94z M13 2h.94v.94h-.94z M14 2h.94v.94h-.94z M15 2h.94v.94h-.94z M16 2h.94v.94h-.94z M12 3h.94v.94h-.94z M13 4h.94v.94h-.94z M14 4h.94v.94h-.94z M15 4h.94v.94h-.94z M16 5h.94v.94h-.94z M12 6h.94v.94h-.94z M13 6h.94v.94h-.94z M14 6h.94v.94h-.94z M15 6h.94v.94h-.94z M20 0h.94v.94h-.94z M20 1h.94v.94h-.94z M18 2h.94v.94h-.94z M19 2h.94v.94h-.94z M20 2h.94v.94h-.94z M21 2h.94v.94h-.94z M22 2h.94v.94h-.94z M20 3h.94v.94h-.94z M20 4h.94v.94h-.94z M20 5h.94v.94h-.94z M22 5h.94v.94h-.94z M21 6h.94v.94h-.94z M24 0h.94v.94h-.94z M25 0h.94v.94h-.94z M26 0h.94v.94h-.94z M27 0h.94v.94h-.94z M28 0h.94v.94h-.94z M24 1h.94v.94h-.94z M24 2h.94v.94h-.94z M24 3h.94v.94h-.94z M25 3h.94v.94h-.94z M26 3h.94v.94h-.94z M27 3h.94v.94h-.94z M24 4h.94v.94h-.94z M24 5h.94v.94h-.94z M24 6h.94v.94h-.94z M31 2h.94v.94h-.94z M32 2h.94v.94h-.94z M33 2h.94v.94h-.94z M30 3h.94v.94h-.94z M34 3h.94v.94h-.94z M30 4h.94v.94h-.94z M34 4h.94v.94h-.94z M30 5h.94v.94h-.94z M34 5h.94v.94h-.94z M31 6h.94v.94h-.94z M32 6h.94v.94h-.94z M33 6h.94v.94h-.94z M36 2h.94v.94h-.94z M38 2h.94v.94h-.94z M39 2h.94v.94h-.94z M40 2h.94v.94h-.94z M36 3h.94v.94h-.94z M37 3h.94v.94h-.94z M36 4h.94v.94h-.94z M36 5h.94v.94h-.94z M36 6h.94v.94h-.94z M42 0h.94v.94h-.94z M43 0h.94v.94h-.94z M44 0h.94v.94h-.94z M45 0h.94v.94h-.94z M46 0h.94v.94h-.94z M42 1h.94v.94h-.94z M42 2h.94v.94h-.94z M42 3h.94v.94h-.94z M43 3h.94v.94h-.94z M44 3h.94v.94h-.94z M45 3h.94v.94h-.94z M42 4h.94v.94h-.94z M42 5h.94v.94h-.94z M42 6h.94v.94h-.94z M48 2h.94v.94h-.94z M52 2h.94v.94h-.94z M48 3h.94v.94h-.94z M52 3h.94v.94h-.94z M48 4h.94v.94h-.94z M52 4h.94v.94h-.94z M48 5h.94v.94h-.94z M51 5h.94v.94h-.94z M52 5h.94v.94h-.94z M49 6h.94v.94h-.94z M50 6h.94v.94h-.94z M52 6h.94v.94h-.94z M54 2h.94v.94h-.94z M56 2h.94v.94h-.94z M57 2h.94v.94h-.94z M54 3h.94v.94h-.94z M55 3h.94v.94h-.94z M58 3h.94v.94h-.94z M54 4h.94v.94h-.94z M58 4h.94v.94h-.94z M54 5h.94v.94h-.94z M58 5h.94v.94h-.94z M54 6h.94v.94h-.94z M58 6h.94v.94h-.94z"/>
-<text x="38" y="255" fill="#ff784d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="22" >//</text>
-<text x="78" y="255" fill="#f5ead8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="23" >bringing FPGA boards back to life</text>
+<g transform="translate(38 93) scale(15)">
+<path class="p" fill="#ffc365" style="animation-delay:0.00s,5.00s" d="M0 5h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.04s,5.02s" d="M1 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.08s,5.04s" d="M2 0h0.94v0.94h-0.94z M2 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.12s,5.05s" d="M3 0h0.94v0.94h-0.94z M3 1h0.94v0.94h-0.94z M3 2h0.94v0.94h-0.94z M3 3h0.94v0.94h-0.94z M3 4h0.94v0.94h-0.94z M3 5h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.16s,5.07s" d="M4 0h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.24s,5.11s" d="M6 2h0.94v0.94h-0.94z M6 3h0.94v0.94h-0.94z M6 4h0.94v0.94h-0.94z M6 5h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.28s,5.13s" d="M7 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.32s,5.14s" d="M8 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.36s,5.16s" d="M9 5h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.40s,5.18s" d="M10 2h0.94v0.94h-0.94z M10 3h0.94v0.94h-0.94z M10 4h0.94v0.94h-0.94z M10 5h0.94v0.94h-0.94z M10 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.48s,5.22s" d="M12 3h0.94v0.94h-0.94z M12 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.52s,5.23s" d="M13 2h0.94v0.94h-0.94z M13 4h0.94v0.94h-0.94z M13 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.56s,5.25s" d="M14 2h0.94v0.94h-0.94z M14 4h0.94v0.94h-0.94z M14 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.60s,5.27s" d="M15 2h0.94v0.94h-0.94z M15 4h0.94v0.94h-0.94z M15 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.64s,5.29s" d="M16 2h0.94v0.94h-0.94z M16 5h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.72s,5.32s" d="M18 2h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.76s,5.34s" d="M19 2h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.80s,5.36s" d="M20 0h0.94v0.94h-0.94z M20 1h0.94v0.94h-0.94z M20 2h0.94v0.94h-0.94z M20 3h0.94v0.94h-0.94z M20 4h0.94v0.94h-0.94z M20 5h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.84s,5.38s" d="M21 2h0.94v0.94h-0.94z M21 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.88s,5.40s" d="M22 2h0.94v0.94h-0.94z M22 5h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:0.96s,5.43s" d="M24 0h0.94v0.94h-0.94z M24 1h0.94v0.94h-0.94z M24 2h0.94v0.94h-0.94z M24 3h0.94v0.94h-0.94z M24 4h0.94v0.94h-0.94z M24 5h0.94v0.94h-0.94z M24 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.00s,5.45s" d="M25 0h0.94v0.94h-0.94z M25 3h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.04s,5.47s" d="M26 0h0.94v0.94h-0.94z M26 3h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.08s,5.49s" d="M27 0h0.94v0.94h-0.94z M27 3h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.12s,5.50s" d="M28 0h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.20s,5.54s" d="M30 3h0.94v0.94h-0.94z M30 4h0.94v0.94h-0.94z M30 5h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.24s,5.56s" d="M31 2h0.94v0.94h-0.94z M31 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.28s,5.58s" d="M32 2h0.94v0.94h-0.94z M32 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.32s,5.59s" d="M33 2h0.94v0.94h-0.94z M33 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.36s,5.61s" d="M34 3h0.94v0.94h-0.94z M34 4h0.94v0.94h-0.94z M34 5h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.44s,5.65s" d="M36 2h0.94v0.94h-0.94z M36 3h0.94v0.94h-0.94z M36 4h0.94v0.94h-0.94z M36 5h0.94v0.94h-0.94z M36 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.48s,5.67s" d="M37 3h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.52s,5.68s" d="M38 2h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.56s,5.70s" d="M39 2h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.60s,5.72s" d="M40 2h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.68s,5.76s" d="M42 0h0.94v0.94h-0.94z M42 1h0.94v0.94h-0.94z M42 2h0.94v0.94h-0.94z M42 3h0.94v0.94h-0.94z M42 4h0.94v0.94h-0.94z M42 5h0.94v0.94h-0.94z M42 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.72s,5.77s" d="M43 0h0.94v0.94h-0.94z M43 3h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.76s,5.79s" d="M44 0h0.94v0.94h-0.94z M44 3h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.80s,5.81s" d="M45 0h0.94v0.94h-0.94z M45 3h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.84s,5.83s" d="M46 0h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.92s,5.86s" d="M48 2h0.94v0.94h-0.94z M48 3h0.94v0.94h-0.94z M48 4h0.94v0.94h-0.94z M48 5h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:1.96s,5.88s" d="M49 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:2.00s,5.90s" d="M50 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:2.04s,5.92s" d="M51 5h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:2.08s,5.94s" d="M52 2h0.94v0.94h-0.94z M52 3h0.94v0.94h-0.94z M52 4h0.94v0.94h-0.94z M52 5h0.94v0.94h-0.94z M52 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:2.16s,5.97s" d="M54 2h0.94v0.94h-0.94z M54 3h0.94v0.94h-0.94z M54 4h0.94v0.94h-0.94z M54 5h0.94v0.94h-0.94z M54 6h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:2.20s,5.99s" d="M55 3h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:2.24s,6.01s" d="M56 2h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:2.28s,6.03s" d="M57 2h0.94v0.94h-0.94z"/>
+<path class="p" fill="#ffc365" style="animation-delay:2.32s,6.04s" d="M58 3h0.94v0.94h-0.94z M58 4h0.94v0.94h-0.94z M58 5h0.94v0.94h-0.94z M58 6h0.94v0.94h-0.94z"/>
+</g>
+<text x="38" y="255" fill="#ff784d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="23">//</text><text x="78.25" y="255" fill="#f5ead8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="23">bringing FPGA boards back to life</text>
+<text x="898" y="255" fill="#d2a77c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" text-anchor="end" letter-spacing="1">DONE</text>
+<rect class="d" x="908" y="242" width="14" height="14" fill="#9ad27b"/>
 </svg>
