@@ -1,20 +1,41 @@
 <h1>
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/header-mobile.svg">
-    <img src="./assets/header.svg" width="100%" alt="JutsFunFor — FPGA bring-up and computer vision">
+    <img src="./assets/header.svg" width="100%" alt="JustForFun: bringing FPGA boards back to life">
   </picture>
 </h1>
 
-## Boards on my bench
+**Big FPGA boards often arrive with little more than a photo.** I work out how they are wired, test every interface on the real hardware, and publish what the next owner needs: checked pins, small designs that work, and bitstreams ready to load.
 
-**[XCZU27DR RFSoC](https://github.com/JutsFunFor/xczu27dr-rfsoc)**\
-If you have this board, start with the [JTAG check](https://github.com/JutsFunFor/xczu27dr-rfsoc/tree/main/jtag). Each interface has its own script. The transceiver test took all eight lanes to 10.3125 Gbps with zero observed bit errors. [RF loopback test](https://github.com/JutsFunFor/xczu27dr-rfsoc/tree/main/adc-dac) · [Bench measurements](https://github.com/JutsFunFor/xczu27dr-rfsoc#what-was-actually-measured).
+<p>
+  <a href="https://github.com/JutsFunFor/alivu13p"><img src="./assets/alivu13p.jpg" width="49%" alt="ALIVU13P accelerator card with a Virtex UltraScale+ XCVU13P and two QSFP28 cages"></a>
+  <a href="https://github.com/JutsFunFor/xczu27dr-rfsoc"><img src="./assets/xczu27dr.jpg" width="49%" alt="XCZU27DR RFSoC board with cables from its DAC outputs to its ADC inputs"></a>
+</p>
 
-**[ALIVU13P accelerator](https://github.com/JutsFunFor/alivu13p)**\
-On this second-hand card I checked two paths independently. Linux could move data to block RAM and UltraRAM over PCIe. Each of the four DDR4 channels passed 8,192 writes and 8,192 reads. [Test log](https://github.com/JutsFunFor/alivu13p/blob/main/docs/validation-2026-09-17.md).
+## [ALIVU13P](https://github.com/JutsFunFor/alivu13p): a datacenter accelerator, second-hand
 
-## Is there coffee in the cup?
+Virtex UltraScale+ **XCVU13P** · 1.7 M LUTs · 12,288 DSPs · 16 GB DDR4 · 2 × QSFP28 · PCIe Gen3
 
-That was the question behind my Raspberry Pi camera project. I tried finding the outline in a cropped frame, then trained a small detector on images from the machines. [Compare the two approaches](https://github.com/JutsFunFor/coffee_detection).
+| Try it | What it did on my card |
+|---|---|
+| 🌐 [Corundum 100G network card](https://github.com/JutsFunFor/alivu13p/tree/main/designs/09_corundum) | 8.6 million frames through both ports in internal loopback, none wrong |
+| 🐺 [Coyote v2, the FPGA operating system](https://github.com/JutsFunFor/alivu13p/tree/main/designs/07_coyote) | swaps a whole shell over PCIe in 1.3 s and an app in 0.5 s, while the PC keeps running |
+| 🔌 [One small design for each interface](https://github.com/JutsFunFor/alivu13p#projects) | PCIe, DDR4, QSFP28, clocks and flash all pass; one command tests them on your card |
 
-I later worked on [YOLOv5 nozzle crops](https://github.com/JutsFunFor/yolov5-main), [event-driven kiosk cameras](https://github.com/JutsFunFor/yolo), and [streaming a camera feed to a browser](https://github.com/JutsFunFor/jsmpeg_streaming). For still images, I built a [CLIP workbench](https://github.com/JutsFunFor/CLIP-classification-web-app) to try a fine-tuned classifier on product photos.
+**[Download the bitstreams](https://github.com/JutsFunFor/alivu13p/releases)** · [What was tested, and what does not work](https://github.com/JutsFunFor/alivu13p/blob/main/STATUS.md)
+
+## [XCZU27DR](https://github.com/JutsFunFor/xczu27dr-rfsoc): a software radio and a computer on one chip
+
+Zynq UltraScale+ **RFSoC** · ADCs and DACs on the FPGA · Arm cores · DDR4 · 2 × QSFP
+
+| Try it | What it did on my board |
+|---|---|
+| 📡 [Send a tone and catch it again](https://github.com/JutsFunFor/xczu27dr-rfsoc/tree/main/adc-dac) | 125 MHz and 375 MHz, each in exactly the right frequency bin |
+| ⚡ [Eight fast serial links](https://github.com/JutsFunFor/xczu27dr-rfsoc/tree/main/qsfp) | 10.3125 Gb/s on every lane, no bit errors seen |
+| 🔍 [First contact over JTAG](https://github.com/JutsFunFor/xczu27dr-rfsoc/tree/main/jtag) | the place to start with a new board |
+
+[All measurements](https://github.com/JutsFunFor/xczu27dr-rfsoc#what-was-actually-measured)
+
+---
+
+**Have one of these boards, or a different one with no manual?** Open an issue and show what you see. And if a repository saves you a week of guessing, a ⭐ helps the next owner find it.
