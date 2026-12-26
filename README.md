@@ -5,10 +5,10 @@
   </picture>
 </p>
 
-<h3 align="center">They came without a manual. Now they have one.</h3>
+<h3 align="center">Now they have a manual</h3>
 
 <p align="center">
-I take big FPGA boards with little or no documentation, find out how they are wired, and publish everything the next owner needs. Every number below was measured on real hardware.
+Every number below was measured on real hardware.
 </p>
 
 <p align="center">
